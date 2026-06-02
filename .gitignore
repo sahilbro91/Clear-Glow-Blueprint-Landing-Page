@@ -1,0 +1,21 @@
+﻿# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private product files and exports
+*.pdf
+*.zip
+*.doc
+*.docx
+*.mp4
+*.mov
+*.avi
+*.xlsx
+*.xls
+
+# Logs/temp
+*.log
+tmp/
+temp/
